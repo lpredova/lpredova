@@ -1,30 +1,37 @@
-# Lovro Predovan | Engineering Manager 🚀
+# Lovro Predovan
 
-Engineering Manager with 10+ years in software engineering and 3+ years leading teams, based in Zagreb, Croatia. I lead 8 to 10 engineers across 2 teams building sports betting and gaming products used by 500K+ users at a leading CEE operator. Outside work, I'm an indie hacker who builds software for fun 🛠️
+**Hands-on Engineering Leader** · AI coding agents · Mobile, Web, Backend & QA · Zagreb, Croatia
 
-## Scope and impact
+I lead mobile, web, backend and QA engineering, and I still write code.
 
-- **Team:** manage 2 product engineering teams (8 to 10 engineers). I own hiring, onboarding, performance reviews and promotions for both.
-- **Product scale:** my teams run production platforms serving 100K+ users.
-- **Delivery speed:** moved releases from monthly to weekly on natives by leveraging AI ecosystem and harness
-- **Launches and programs:** led my teams through rollouts of new markets, rewrites, performance improvements and delivered cross-team programs with product, design and data partners.
-- **People growth:** hired or promoted 4+ engineers and mentor engineers toward senior roles.
+At work I moved our native apps from monthly to weekly releases by making AI coding agents part of how the whole team ships, not a side experiment:
 
-## How I lead
+- **Shared rules.** One set of agent rules and conventions lives with the code, so every engineer's agent follows the same standards.
+- **Same review bar.** Agent-written code goes through the same review as human-written code. Speed doesn't lower quality.
+- **Safety net first.** Automated regression tests, CI/CD and a weekly release train make it safe to ship faster.
 
-- Set clear team goals tied to product outcomes, then remove blockers instead of prescribing solutions.
-- Stay technical enough to review designs and make trade-off calls with my tech leads.
-- Keep delivery predictable: clear priorities, honest status, no surprises for stakeholders.
-- Grow engineers through regular 1:1s, clear expectations and direct feedback.
+I've taken three products from zero to one: Superscore, Rentlio and Sportening.
 
-## Technical background
+## CourtCrew
 
-Elixir, Go, TypeScript, PHP, SQL, Flutter. AWS, GCP and DigitalOcean. Distributed systems, APIs, CI/CD, observability.
+[CourtCrew](https://courtcrew.co) is a mobile app for sports referees. It tracks matches, fees, travel and crews. Claude reads match assignments from photos, PDFs and federation emails, so referees don't have to type them in.
 
-## Side projects 🧪
+## How I build CourtCrew with AI
 
-I'm an indie hacker and build software as a hobby. Earlier open-source work includes Katyusha (REST/SOAP API fuzzer), njuhalo (Go marketplace watcher) and ressie (ELK monitoring and threat analysis).
+I build it on my own and manage AI agents like a team, not like autocomplete. I make the product and architecture decisions and review every change.
 
-## Connect 📫
+- **Roles, not one big chat.** A PM agent keeps the backlog and the decisions log, a launch agent drafts go-to-market material, and around 10 worker agents run in parallel, one feature or bug per branch.
+- **Guardrails over trust.** Every change passes lint, type checks, 1,700+ tests and an automated PR review, then a staging deploy, before I merge it.
+- **Mistakes become checks.** I replaced the "mistakes to avoid" doc that agents had to read with deterministic checks that fail CI.
+- **Production feeds back.** Sentry crashes go to an agent that reproduces the crash, fixes it and opens a PR for my review.
+- **Red-team reviews.** Before a big decision, agents with different briefs critique it, and I make the call.
 
-[LinkedIn](https://www.linkedin.com/in/lovropredovan/) | lovro.predovan@gmail.com
+**Tools:** Claude Code · Claude API · Flutter · TypeScript · Codemagic · Sentry
+
+## Stack
+
+Flutter · Go · Elixir · TypeScript · SQL · AWS · GCP · DigitalOcean
+
+## Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/lovropredovan/)
